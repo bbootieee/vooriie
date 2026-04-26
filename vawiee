@@ -10009,7 +10009,7 @@ end
 		end
 
 
-
+--[[
 		LPH_NO_VIRTUALIZE(function()
 
 		if IsMobile() then
@@ -10075,6 +10075,10 @@ end
 		end
 		end)()
 
+		]]
+
+
+		
 		function TeleportToBallCarrier()
 			local character = game:GetService("Players").LocalPlayer.Character
 			local Opp = findOpp()
